@@ -1,6 +1,7 @@
 # Hola, soy Dayanna Martínez Gómez 👋
 
 **Ingeniera Industrial | Analítica de Datos, BI y Automatización**
+
 📍 Medellín, Colombia
 
 Convierto datos dispersos en información confiable para tomar decisiones. Desarrollo procesos ETL con Python, SQL y PySpark, construyo tableros en Power BI y automatizo flujos de trabajo con Power Platform.
